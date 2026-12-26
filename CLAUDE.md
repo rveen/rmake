@@ -37,7 +37,7 @@ of the project: read it, then `README.md`, before changing anything.
 - Git: work on `main` directly, no feature branches; commit and push when a
   milestone is finished and the owner says so. Commit messages start with
   `Mn: ` and end with the `Co-Authored-By` trailer. The GitHub repo
-  `rveen/rmake` is private.
+  `rveen/rmake` is public, under the MIT license (`LICENSE`).
 - Go stdlib only (`golang.org/x/sys` allowed if needed), `go 1.23` in
   `go.mod` (1.24 installed).
 - Before reporting a milestone done: `gofmt -l .` empty, `go vet ./...`,
