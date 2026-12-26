@@ -871,3 +871,7 @@ on M1 and can proceed in parallel with M2–M5.
 5. **Name.** Decided: the project is rmake, the command `rmk` (short to type;
    `mk` and `doo` were rejected: Plan 9's mk, slang). The build file, the
    `.rmake/` directory and the `RMAKE_*` variables keep the project name.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
